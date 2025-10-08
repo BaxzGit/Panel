@@ -1,0 +1,40 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Admin - Panel PTRODITICAL</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar"><h1>Admin Panel</h1><div id="clock" class="clock">--:--:--</div></header>
+  <main class="container">
+    <section id="loginSection">
+      <h2>Login Admin</h2>
+      <input id="adminPw" placeholder="Password admin" type="password" />
+      <button id="btnLogin">Login</button>
+      <div id="loginMsg"></div>
+    </section>
+
+    <section id="adminSection" style="display:none">
+      <h2>Kelola Panel</h2>
+      <form id="addForm">
+        <input name="title" placeholder="Judul" required />
+        <input name="challenge" placeholder="Challenge (pertanyaan)" />
+        <input name="answer" placeholder="Jawaban yang benar" required />
+        <input name="data" placeholder="Data (akan ditampilkan saat benar)" />
+        <textarea name="description" placeholder="Deskripsi singkat"></textarea>
+        <button type="submit">Tambahkan Panel</button>
+      </form>
+
+      <h3>Riwayat Klaim</h3>
+      <button id="loadClaims">Muat Riwayat</button>
+      <pre id="claimsArea"></pre>
+
+      <h3>Daftar Panel</h3>
+      <div id="adminPanels"></div>
+    </section>
+  </main>
+  <script src="/admin.js"></script>
+</body>
+</html>
